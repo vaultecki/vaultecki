@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm vaultecki 👋
 
-<!--
-**vaultecki/vaultecki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build open-source tools focused on **privacy, offline workflows, encrypted data transfer, and local/mesh networking** — mostly in Python, Rust, Kotlin, and OpenWrt.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔐 Offline Transfer & Security
+- **[py-qr-data-exchange](https://github.com/vaultecki/py-qr-data-exchange)** — Transfer files offline as encrypted QR codes. GUI and CLI for Windows and Linux, built for air-gapped machines and paper backups.
+- **[DroidQRDataExchange](https://github.com/vaultecki/DroidQRDataExchange)** — Android app for encrypted file transfer via QR codes (Argon2i + NaCl SecretBox), fully offline and wire-compatible with `py-qr-data-exchange` (early stage).
+- **[py-otp-gui](https://github.com/vaultecki/py-otp-gui)** — Offline TOTP (2FA) client built with Python and Tkinter.
+
+### 🌐 Networking & Mesh
+- **[openwrt-yggbox](https://github.com/vaultecki/openwrt-yggbox)** — Community mesh networks without central servers, powered by OpenWrt, 802.11s, Yggdrasil, and Tor.
+- **[py-tasmota-update](https://github.com/vaultecki/py-tasmota-update)** — Network scanner and Tkinter GUI for managing Tasmota WiFi devices (OTA updates, default config rollout, encrypted credential storage).
+
+### 🎮 Other Projects
+- **[py-example-pong](https://github.com/vaultecki/py-example-pong)** — Peer-to-peer multiplayer Pong clone built with Python and Kivy using multicast discovery and compressed UDP.
+
+---
+
+### 🛠️ Tech Stack
+`Python` · `Rust` · `Kotlin` · `OpenWrt` · `Cryptography` · `Linux`
+
+---
+*Most projects are licensed under open-source terms and designed to run locally without cloud dependencies.*
