@@ -12,6 +12,7 @@ I build open-source tools focused on **privacy, offline workflows, encrypted dat
 ### 🌐 Networking & Mesh
 - **[openwrt-yggbox](https://github.com/vaultecki/openwrt-yggbox)** — Community mesh networks without central servers, powered by OpenWrt, 802.11s, Yggdrasil, and Tor.
 - **[py-tasmota-update](https://github.com/vaultecki/py-tasmota-update)** — Network scanner and Tkinter GUI for managing Tasmota WiFi devices (OTA updates, default config rollout, encrypted credential storage).
+- **[ha-addon/yggdrasil](https://github.com/vaultecki/ha-addons)** — Home Assistant add-on for the Yggdrasil overlay network: permanent IPv6 address, configurable peers and a built-in firewall
 
 ### 🎮 Other Projects
 - **[py-example-pong](https://github.com/vaultecki/py-example-pong)** — Peer-to-peer multiplayer Pong clone built with Python and Kivy using multicast discovery and compressed UDP.
