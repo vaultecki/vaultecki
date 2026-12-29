@@ -8,6 +8,7 @@ I build open-source tools focused on **privacy, offline workflows, encrypted dat
 - **[py-qr-data-exchange](https://github.com/vaultecki/py-qr-data-exchange)** — Transfer files offline as encrypted QR codes. GUI and CLI for Windows and Linux, built for air-gapped machines and paper backups.
 - **[DroidQRDataExchange](https://github.com/vaultecki/DroidQRDataExchange)** — Android app for encrypted file transfer via QR codes (Argon2i + NaCl SecretBox), fully offline and wire-compatible with `py-qr-data-exchange` (early stage).
 - **[py-otp-gui](https://github.com/vaultecki/py-otp-gui)** — Offline TOTP (2FA) client built with Python and Tkinter.
+- **[py-vault-notebook](https://github.com/vaultecki/py-vault-notebook)** — Personal desktop wiki for AsciiDoc notes: editor, full-text search, page graph, version history and Git sync, PDF export. Built with Python and PySide6.
 
 ### 🌐 Networking & Mesh
 - **[openwrt-yggbox](https://github.com/vaultecki/openwrt-yggbox)** — Community mesh networks without central servers, powered by OpenWrt, 802.11s, Yggdrasil, and Tor.
